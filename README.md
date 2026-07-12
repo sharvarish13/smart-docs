@@ -1,2 +1,12 @@
-# smart-docs
-Smart Docs - Scan, Create &amp; Organize
+# Smart Docs
+
+A modern document scanner and PDF toolkit.
+
+## Features
+- Document Scanner
+- PDF Tools
+- Image Compressor
+- OCR
+- My Handwriting
+- QR Tools
+- Dark Mode
